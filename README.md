@@ -6,7 +6,7 @@ An interactive Streamlit app that compares three machine-learning models on the 
 
 Enter a passenger's details and the app shows each model's prediction and estimated survival probability side by side. Seeing the models together makes the differences between them visible. The same passenger can get quite different probabilities from a decision tree, a random forest and a logistic regression.
 
-<p align="center"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/Oluchi-Ojodare/main/titanic_app.png" alt="The app showing survival predictions from three models for one passenger" width="75%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Oluchi-Ojodare/Oluchi-Ojodare/main/assets/titanic_app.png" alt="The app showing survival predictions from three models for one passenger" width="75%"></p>
 
 ## What it does
 
